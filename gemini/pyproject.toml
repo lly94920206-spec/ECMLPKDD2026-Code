@@ -1,0 +1,11 @@
+[project]
+name = "sign-constraint-llm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0.0",
+    "pandas>=2.3.3",
+    "scipy>=1.15.3",
+]
